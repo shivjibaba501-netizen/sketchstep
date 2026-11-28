@@ -1,0 +1,10 @@
+{
+  "name": "SketchStep AI",
+  "short_name": "SketchStep",
+  "description": "Turn a reference image into a step-by-step drawing lesson.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#100d1b",
+  "theme_color": "#171326",
+  "icons": []
+}
